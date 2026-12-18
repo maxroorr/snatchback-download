@@ -7,7 +7,7 @@
 | Download | For |
 |---|---|
 | [Android App](https://snatchback.nexorallc.co/#download) | Android 8 And Newer |
-| [Windows Software](https://github.com/maxroorr/snatchback-download/releases/latest) | Windows 10 And 11 |
+| [Windows Software](https://snatchback.nexorallc.co/download/windows) | Windows 10 And 11 |
 | [Any Browser](https://snatchback.nexorallc.co/app) | Nothing To Install |
 
 ## What It Does
